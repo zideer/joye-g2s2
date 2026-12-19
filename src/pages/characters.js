@@ -125,7 +125,7 @@ export const charactersPage = {
             <ol class="rules-list">
               ${cloverRules.map((rule, index) => `<li><span>${String(index + 1).padStart(2, '0')}</span><p>${rule}</p></li>`).join('')}
             </ol>
-            <a class="text-link" href="#/stories/14">读《落叶扫不完的下午》 ${icon('arrowRight')}</a>
+            <a class="text-link" href="#/stories/14">读《回老家：油菜花和一条土路》 ${icon('arrowRight')}</a>
           </div>
         </section>
 
